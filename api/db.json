@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "name": "muhsin",
+      "age": "47",
+      "email": "muhsin@example.com",
+      "id": "TNtWDvUrr04"
+    },
+    {
+      "name": "kaifiat",
+      "age": 40,
+      "email": "kaifiat@example.com",
+      "id": "kHcngfrZK4g"
+    },
+    {
+      "name": "hameed",
+      "age": "303",
+      "email": "hameed@example.com",
+      "id": "DEw-rP96vgQ"
+    },
+    {
+      "name": "treatname",
+      "email": "test@email.com",
+      "age": 31,
+      "id": "w7KTP65pBN8"
+    },
+    {
+      "name": "munsif",
+      "email": "munsifkhankhaksar@gmail.com",
+      "age": "34",
+      "id": "N46GkJWM68M"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
